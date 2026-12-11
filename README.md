@@ -1,7 +1,5 @@
 # my_bot: ROS 2 Differential Drive Robot
 
-**Author:** Ashwin
-
 Mapping, localization and autonomous navigation on a physical indoor robot.
 
 ## Components
