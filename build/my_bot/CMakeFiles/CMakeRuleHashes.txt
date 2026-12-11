@@ -1,0 +1,2 @@
+# Hashes of file build rules.
+63ea540487bd53ee835ad4d6bda6ccdd CMakeFiles/my_bot_uninstall

@@ -1,0 +1,85 @@
+[0.008s] Invoking command in '/home/ashwin/dev1_ws/build/my_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ashwin/dev1_ws/src/my_bot -DCMAKE_INSTALL_PREFIX=/home/ashwin/dev1_ws/install/my_bot
+[0.060s] -- The C compiler identification is GNU 11.4.0
+[0.107s] -- The CXX compiler identification is GNU 11.4.0
+[0.115s] -- Detecting C compiler ABI info
+[0.180s] -- Detecting C compiler ABI info - done
+[0.186s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.186s] -- Detecting C compile features
+[0.186s] -- Detecting C compile features - done
+[0.189s] -- Detecting CXX compiler ABI info
+[0.264s] -- Detecting CXX compiler ABI info - done
+[0.269s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.269s] -- Detecting CXX compile features
+[0.270s] -- Detecting CXX compile features - done
+[0.272s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.387s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.447s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.495s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.502s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.503s] -- Added test 'lint_cmake' to check CMake code style
+[0.504s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.508s] -- Added test 'xmllint' to check XML markup files
+[0.508s] -- Configuring done
+[0.510s] -- Generating done
+[0.511s] -- Build files have been written to: /home/ashwin/dev1_ws/build/my_bot
+[0.515s] Invoked command in '/home/ashwin/dev1_ws/build/my_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ashwin/dev1_ws/src/my_bot -DCMAKE_INSTALL_PREFIX=/home/ashwin/dev1_ws/install/my_bot
+[0.517s] Invoking command in '/home/ashwin/dev1_ws/build/my_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ashwin/dev1_ws/build/my_bot -- -j12 -l12
+[0.556s] Invoked command in '/home/ashwin/dev1_ws/build/my_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ashwin/dev1_ws/build/my_bot -- -j12 -l12
+[0.566s] Invoking command in '/home/ashwin/dev1_ws/build/my_bot': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ashwin/dev1_ws/build/my_bot
+[0.572s] -- Install configuration: ""
+[0.572s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/config
+[0.572s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/config/ball_tracker_params_sim.yaml
+[0.572s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/config/main.rviz
+[0.572s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/config/gz_bridge.yaml
+[0.573s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/config/joystick.yaml
+[0.573s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/config/mapper_params_online_async.yaml
+[0.573s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/config/drive_bot.rviz
+[0.573s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/config/twist_mux.yaml
+[0.573s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/config/map.rviz
+[0.573s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/config/ball_tracker_params_robot.yaml
+[0.573s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/config/empty.yaml
+[0.573s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/config/nav2_params.yaml
+[0.573s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/config/view_bot.rviz
+[0.573s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/config/my_controllers.yaml
+[0.573s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/config/gaz_ros2_ctl_use_sim.yaml
+[0.574s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/description
+[0.574s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/description/ros2_control.xacro
+[0.574s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/description/robot.urdf.xacro
+[0.574s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/description/inertial_macros.xacro
+[0.574s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/description/face.xacro
+[0.574s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/description/depth_camera.xacro
+[0.574s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/description/robot_core.xacro
+[0.574s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/description/gazebo_control.xacro
+[0.574s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/description/lidar.xacro
+[0.575s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/description/camera.xacro
+[0.575s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/launch
+[0.575s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/launch/joystick.launch.py
+[0.575s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/launch/online_async_launch.py
+[0.575s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/launch/rplidar.launch.py
+[0.575s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/launch/camera.launch.py
+[0.575s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/launch/launch_robot.launch.py
+[0.575s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/launch/localization_launch.py
+[0.575s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/launch/launch_sim.launch.py
+[0.576s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/launch/rsp.launch.py
+[0.576s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/launch/navigation_launch.py
+[0.576s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/launch/ball_tracker.launch.py
+[0.576s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/worlds
+[0.576s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/worlds/obstacles.world
+[0.576s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/worlds/cafe.world
+[0.577s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/worlds/empty.world
+[0.577s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/ament_index/resource_index/package_run_dependencies/my_bot
+[0.577s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/ament_index/resource_index/parent_prefix_path/my_bot
+[0.577s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/environment/ament_prefix_path.sh
+[0.577s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/environment/ament_prefix_path.dsv
+[0.577s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/environment/path.sh
+[0.577s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/environment/path.dsv
+[0.577s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/local_setup.bash
+[0.578s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/local_setup.sh
+[0.578s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/local_setup.zsh
+[0.578s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/local_setup.dsv
+[0.578s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/package.dsv
+[0.578s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/ament_index/resource_index/packages/my_bot
+[0.578s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/cmake/my_botConfig.cmake
+[0.578s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/cmake/my_botConfig-version.cmake
+[0.578s] -- Installing: /home/ashwin/dev1_ws/install/my_bot/share/my_bot/package.xml
+[0.580s] Invoked command in '/home/ashwin/dev1_ws/build/my_bot' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ashwin/dev1_ws/build/my_bot
