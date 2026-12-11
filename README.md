@@ -2,35 +2,6 @@
 
 Mapping, localization and autonomous navigation on a physical indoor robot.
 
-## Components
-
-| Part | Model used |
-|---|---|
-| Computer | _fill in (e.g. Raspberry Pi model)_ |
-| Controller | Arduino: _fill in_ |
-| Motor driver | _fill in_ |
-| Motors with encoders | _fill in_ |
-| LiDAR | RPLIDAR _fill in model_ |
-| Battery and regulator | _fill in_ |
-| Emergency stop switch | _fill in_ |
-
-## Wiring
-
-| From | To |
-|---|---|
-| Left encoder A / B | Arduino pins _fill in_ |
-| Right encoder A / B | Arduino pins _fill in_ |
-| Motor driver inputs | Arduino pins _fill in_ |
-| Motors | Motor driver outputs |
-| Arduino | Computer (USB) |
-| LiDAR | Computer (USB) |
-| Battery + | Fuse → stop switch → motor driver power |
-| Battery | Voltage regulator → computer |
-| All grounds | Connected together |
-
-**Stopping the robot:** switch off the motor power with the emergency stop switch.
-
-## Software
 
 - Ubuntu 22.04, ROS 2 Humble
 
@@ -116,15 +87,6 @@ ros2 launch my_bot navigation_launch.py use_sim_time:=false \
 
 Send a goal in RViz with **Nav2 Goal**. Place an obstacle in the path to test avoidance.
 
-## Demo videos
-
-- Assembled robot: _link_
-- Teleoperation: _link_
-- Mapping: _link_
-- Localization: _link_
-- Autonomous navigation: _link_
-
 ## Credits
 
 Based on [Ak-wagle/my_bot1](https://github.com/Ak-wagle/my_bot1).
-# dev1_ws
